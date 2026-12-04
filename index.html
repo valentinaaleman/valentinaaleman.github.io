@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon_32x32.png">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -186,7 +186,7 @@
 
               <div class="dp-overview-cards-grid">
                 <!-- Card A: Discover Your Potential -->
-                <div class="dp-overview-card">
+                <div class="dp-overview-card dp-overview-card-quiz">
                   <h4 class="dp-card-title">Five questions to discover your digital potential</h4>
                   <p class="dp-card-desc">A quick, clear assessment to identify opportunities for improvement in your business.</p>
                   <button type="button" class="btn btn-dp-primary dp-card-btn" id="dpBtnStartCheckFromOverview">
@@ -195,7 +195,7 @@
                 </div>
 
                 <!-- Card B: Live Project -->
-                <div class="dp-overview-card">
+                <div class="dp-overview-card dp-overview-card-live">
                   <h4 class="dp-card-title">Check out our live project</h4>
                   <p class="dp-card-desc">Explore how we apply strategy, creativity and technology to our own website.</p>
                   <button type="button" class="btn btn-dp-primary dp-card-btn" id="dpBtnExploreLiveFromOverview">
@@ -227,7 +227,7 @@
 
                 <!-- Question Container -->
                 <div class="dp-question-container" id="dpQuestionContainer">
-                  <h4 class="dp-question-title" id="dpQuestionTitle">Does your business have a website?</h4>
+                  <h4 class="dp-question-title" id="dpQuestionTitle" tabindex="-1">Does your business have a website?</h4>
                   <div class="dp-options-list" id="dpOptionsList" role="radiogroup" aria-labelledby="dpQuestionTitle">
                     <label class="dp-option-label" for="dpOpt_0_0">
                       <input type="radio" name="dp_question_0" id="dpOpt_0_0" class="dp-option-radio" value="up_to_date">
@@ -249,17 +249,13 @@
 
                 <!-- Check Controls -->
                 <div class="dp-check-footer">
-                  <button type="button" class="btn-dp-secondary" id="dpBtnBack" style="visibility: hidden;">
+                  <button type="button" class="btn-dp-secondary" id="dpBtnBack">
                     ← BACK
                   </button>
                   <button type="button" class="btn btn-dp-primary" id="dpBtnNext" disabled>
                     NEXT →
                   </button>
                 </div>
-              </div>
-
-              <div class="dp-secondary-link-wrap">
-                <button type="button" class="dp-text-link" id="dpBtnBackToOverviewFromCheck">← Back to Digital Presence</button>
               </div>
             </div>
 
@@ -380,61 +376,68 @@
               </div>
 
               <div class="dp-tracker-list">
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono1.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Communication Strategy</h4>
-                    <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                    <p class="dp-tracker-note">Strategic narrative architecture, clear positioning and audience-focused content hierarchy.</p>
                   </div>
-                  <p class="dp-tracker-note">Strategic narrative architecture, clear positioning and audience-focused content hierarchy.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono2.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Creative Direction &amp; Visual Identity</h4>
-                    <span class="dp-status-badge dp-status-complete">COMPLETED</span>
+                    <p class="dp-tracker-note">Four-level Inter typography system, cream and off-white palette, grid-based layouts and finalized visual direction.</p>
                   </div>
-                  <p class="dp-tracker-note">Four-level Inter typography system, cream and off-white palette, grid-based layouts and finalized visual direction.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-complete">COMPLETED</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono3.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Website Design &amp; Development</h4>
-                    <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                    <p class="dp-tracker-note">Fully responsive one-page website featuring interactive case studies and a digital assessment module.</p>
                   </div>
-                  <p class="dp-tracker-note">Fully responsive one-page website featuring interactive case studies and a digital assessment module.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono4.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Search Engine Optimization (SEO)</h4>
-                    <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                    <p class="dp-tracker-note">Semantic HTML5 structure, metadata, indexing hierarchy and resource optimization for Core Web Vitals.</p>
                   </div>
-                  <p class="dp-tracker-note">Semantic HTML5 structure, metadata, indexing hierarchy and resource optimization for Core Web Vitals.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono5.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Performance &amp; Analytics</h4>
-                    <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                    <p class="dp-tracker-note">High-resolution image optimization, lightweight code and privacy-conscious interaction tracking.</p>
                   </div>
-                  <p class="dp-tracker-note">High-resolution image optimization, lightweight code and privacy-conscious interaction tracking.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">IN PROGRESS</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono6.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Business Automation</h4>
-                    <span class="dp-status-badge dp-status-pending">PENDING</span>
+                    <p class="dp-tracker-note">Contact intake workflow, automated assessment summaries and a structured consultation booking process.</p>
                   </div>
-                  <p class="dp-tracker-note">Contact intake workflow, automated assessment summaries and a structured consultation booking process.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-pending">PENDING</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono7.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Results &amp; Improvements</h4>
-                    <span class="dp-status-badge dp-status-pending">PENDING</span>
+                    <p class="dp-tracker-note">Aggregated traffic performance, analysis of completed assessments and ongoing interaction records based on real data.</p>
                   </div>
-                  <p class="dp-tracker-note">Aggregated traffic performance, analysis of completed assessments and ongoing interaction records based on real data.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-pending">PENDING</span>
+                </article>
               </div>
 
               <div class="dp-live-project-footer">
@@ -442,7 +445,7 @@
                   DISCOVER YOUR POTENTIAL →
                 </button>
                 <button type="button" class="btn-dp-secondary" id="dpBtnBackToOverviewFromLive">
-                  ← Back to Digital Presence
+                  ← BACK TO DIGITAL PRESENCE
                 </button>
               </div>
             </div>
@@ -1108,21 +1111,6 @@
               <a href="https://linkedin.com/in/valentina-aleman/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Connect ↗</a>
             </div>
           </div>
-
-          <div class="contact-card social-card code-card">
-            <div class="contact-card-header">
-              <a href="https://github.com/valentinaaleman" target="_blank" rel="noopener noreferrer" class="contact-service-icon" aria-label="Explore Valentina Alemán's repositories on GitHub">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                </svg>
-              </a>
-              <div class="contact-label">CODE &amp; DECENTRALIZED WORKFLOW</div>
-            </div>
-            <p class="contact-subtext">Open-source repositories, living prototypes, versioned codebases, and collaborative AI workflows.</p>
-            <div class="contact-action-row">
-              <a href="https://github.com/valentinaaleman" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Explore ↗</a>
-            </div>
-          </div>
         </div>
 
         <div class="contact-footer-note">
@@ -1152,6 +1140,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2.2"></script>
+  <script src="script.js?v=2.3"></script>
 </body>
 </html>

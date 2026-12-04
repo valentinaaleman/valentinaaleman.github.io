@@ -382,6 +382,7 @@ function initDigitalPresenceModule() {
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (openBannerBtn) openBannerBtn.focus();
   }
 
   // Switch between views: check, results, overview, liveProject
@@ -492,12 +493,21 @@ function initDigitalPresenceModule() {
 
     // Configure Back and Next buttons
     if (btnBack) {
-      btnBack.style.visibility = stepIndex === 0 ? 'hidden' : 'visible';
+      btnBack.style.visibility = 'visible';
+      btnBack.textContent = stepIndex === 0 ? '← BACK' : '← PREVIOUS';
     }
 
     if (btnNext) {
       btnNext.disabled = userAnswers[stepIndex] === null;
       btnNext.textContent = stepIndex === questions.length - 1 ? 'SEE MY RESULTS →' : 'NEXT →';
+    }
+
+    const modalBody = modal.querySelector('.dp-modal-body');
+    if (modalBody) {
+      modalBody.scrollTop = 0;
+    }
+    if (questionTitle) {
+      questionTitle.focus({ preventScroll: true });
     }
   }
 
@@ -606,6 +616,8 @@ function initDigitalPresenceModule() {
     btnBack.addEventListener('click', () => {
       if (currentStep > 0) {
         renderQuestionStep(currentStep - 1);
+      } else {
+        switchView('overview');
       }
     });
   }
@@ -756,6 +768,7 @@ function initDigitalPresenceModule() {
       const clientCompanyVal = leadCompany.value.trim();
 
       const assessmentData = {
+        lang: (document.documentElement.lang || 'en').slice(0, 2).toLowerCase(),
         timestamp: new Date().toLocaleString('es-ES', { timeZone: 'America/Caracas' }),
         client: {
           name: clientNameVal,
