@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon_32x32.png">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -180,15 +180,17 @@
           <div class="dp-modal-body">
             <!-- VIEW 1: MAIN / PRESENCIA DIGITAL -->
             <div id="dpViewOverview" class="dp-view dp-view-active">
-              <div class="dp-view-header">
-                <h3 id="dpModalTitle" class="dp-view-title">PRESENCIA DIGITAL</h3>
-                <p class="dp-view-subtitle">Explora lo que podemos construir y cómo lo construimos.</p>
+              <div class="dp-view-hero">
+                <h3 id="dpModalTitle" class="sr-only">Presencia Digital</h3>
+                <p class="sr-only">Explora lo que podemos construir y cómo lo construimos.</p>
+                <img src="assets/media/digital/presencia/entrada.png" alt="" class="dp-hero-art" aria-hidden="true">
               </div>
 
               <div class="dp-overview-cards-grid">
                 <!-- Card A: Descubre tu potencial -->
-                <div class="dp-overview-card">
-                  <h4 class="dp-card-title">Cinco preguntas para descubrir tu potencial digital</h4>
+                <div class="dp-overview-card dp-overview-card-quiz">
+                  <h4 class="sr-only">Cinco preguntas para descubrir tu potencial digital</h4>
+                  <img src="assets/media/digital/presencia/sticker1.png" alt="" class="dp-card-sticker" aria-hidden="true">
                   <p class="dp-card-desc">Un diagnóstico rápido y claro para identificar oportunidades de mejora en tu negocio.</p>
                   <button type="button" class="btn btn-dp-primary dp-card-btn" id="dpBtnStartCheckFromOverview">
                     DESCÚBRELO EN 2 MINUTOS →
@@ -196,8 +198,9 @@
                 </div>
 
                 <!-- Card B: Proyecto en vivo -->
-                <div class="dp-overview-card">
-                  <h4 class="dp-card-title">Chequea nuestro proyecto en vivo</h4>
+                <div class="dp-overview-card dp-overview-card-live">
+                  <h4 class="sr-only">Chequea nuestro proyecto en vivo</h4>
+                  <img src="assets/media/digital/presencia/sticker2.png" alt="" class="dp-card-sticker" aria-hidden="true">
                   <p class="dp-card-desc">Explora cómo aplicamos estrategia, creatividad y tecnología en nuestra propia web.</p>
                   <button type="button" class="btn btn-dp-primary dp-card-btn" id="dpBtnExploreLiveFromOverview">
                     EXPLORA EL PROYECTO →
@@ -208,9 +211,10 @@
 
             <!-- VIEW 2: CUESTIONARIO -->
             <div id="dpViewCheck" class="dp-view">
-              <div class="dp-view-header">
-                <h3 class="dp-view-title">Descubre tu potencial digital</h3>
-                <p class="dp-view-subtitle">Cinco preguntas para identificar oportunidades de mejora.</p>
+              <div class="dp-view-hero">
+                <h3 class="sr-only">Descubre tu potencial digital</h3>
+                <p class="sr-only">Cinco preguntas para identificar oportunidades de mejora.</p>
+                <img src="assets/media/digital/presencia/cuestionario.png" alt="" class="dp-hero-art" aria-hidden="true">
               </div>
 
               <div class="dp-check-card">
@@ -228,7 +232,7 @@
 
                 <!-- Question Container -->
                 <div class="dp-question-container" id="dpQuestionContainer">
-                  <h4 class="dp-question-title" id="dpQuestionTitle">¿Tu negocio tiene un sitio web?</h4>
+                  <h4 class="dp-question-title" id="dpQuestionTitle" tabindex="-1">¿Tu negocio tiene un sitio web?</h4>
                   <div class="dp-options-list" id="dpOptionsList" role="radiogroup" aria-labelledby="dpQuestionTitle">
                     <label class="dp-option-label" for="dpOpt_0_0">
                       <input type="radio" name="dp_question_0" id="dpOpt_0_0" class="dp-option-radio" value="up_to_date">
@@ -250,17 +254,13 @@
 
                 <!-- Check Controls -->
                 <div class="dp-check-footer">
-                  <button type="button" class="btn-dp-secondary" id="dpBtnBack" style="visibility: hidden;">
-                    ← ANTERIOR
+                  <button type="button" class="btn-dp-secondary" id="dpBtnBack">
+                    ← VOLVER
                   </button>
                   <button type="button" class="btn btn-dp-primary" id="dpBtnNext" disabled>
                     SIGUIENTE →
                   </button>
                 </div>
-              </div>
-
-              <div class="dp-secondary-link-wrap">
-                <button type="button" class="dp-text-link" id="dpBtnBackToOverviewFromCheck">← Volver a Presencia Digital</button>
               </div>
             </div>
 
@@ -375,67 +375,75 @@
 
             <!-- VIEW 5: PROYECTO EN VIVO -->
             <div id="dpViewLiveProject" class="dp-view">
-              <div class="dp-view-header">
-                <h3 class="dp-view-title">PROYECTO EN VIVO</h3>
-                <p class="dp-view-subtitle">¿Qué pasa cuando una estratega creativa y un desarrollador unen sus mentes?</p>
+              <div class="dp-view-hero">
+                <h3 class="sr-only">Proyecto en vivo</h3>
+                <p class="sr-only">¿Qué pasa cuando una estratega creativa y un desarrollador unen sus mentes?</p>
+                <img src="assets/media/digital/presencia/proyecto.png" alt="" class="dp-hero-art" aria-hidden="true">
               </div>
 
               <div class="dp-tracker-list">
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono1.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Estrategia de comunicación</h4>
-                    <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                    <p class="dp-tracker-note">Arquitectura narrativa estratégica, posicionamiento claro y jerarquía de textos orientada a la audiencia.</p>
                   </div>
-                  <p class="dp-tracker-note">Arquitectura narrativa estratégica, posicionamiento claro y jerarquía de textos orientada a la audiencia.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono2.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Dirección creativa &amp; identidad visual</h4>
-                    <span class="dp-status-badge dp-status-complete">COMPLETADO</span>
+                    <p class="dp-tracker-note">Sistema tipográfico Inter de cuatro niveles, paleta crema y hueso, layouts de grilla y dirección visual finalizada.</p>
                   </div>
-                  <p class="dp-tracker-note">Sistema tipográfico Inter de cuatro niveles, paleta crema y hueso, layouts de grilla y dirección visual finalizada.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-complete">COMPLETADO</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono3.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Diseño &amp; desarrollo web</h4>
-                    <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                    <p class="dp-tracker-note">Sitio de página única (one page) completamente responsivo, con casos de estudio interactivos y módulo de diagnóstico.</p>
                   </div>
-                  <p class="dp-tracker-note">Sitio de página única (one page) completamente responsivo, con casos de estudio interactivos y módulo de diagnóstico.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono4.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Optimización para motores de búsqueda (SEO)</h4>
-                    <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                    <p class="dp-tracker-note">Estructura HTML5 semántica, metadatos, jerarquía de indexación y optimización de recursos para Core Web Vitals.</p>
                   </div>
-                  <p class="dp-tracker-note">Estructura HTML5 semántica, metadatos, jerarquía de indexación y optimización de recursos para Core Web Vitals.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono5.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Rendimiento &amp; analítica</h4>
-                    <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                    <p class="dp-tracker-note">Procesamiento de imágenes de alta resolución, código ligero y seguimiento de interacciones que respeta la privacidad.</p>
                   </div>
-                  <p class="dp-tracker-note">Procesamiento de imágenes de alta resolución, código ligero y seguimiento de interacciones que respeta la privacidad.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-in-progress">EN PROGRESO</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono6.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Automatización de negocios</h4>
-                    <span class="dp-status-badge dp-status-pending">PENDIENTE</span>
+                    <p class="dp-tracker-note">Flujo de recepción de contactos, síntesis automatizada de evaluaciones y proceso estructurado de reserva de consultas.</p>
                   </div>
-                  <p class="dp-tracker-note">Flujo de recepción de contactos, síntesis automatizada de evaluaciones y proceso estructurado de reserva de consultas.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-pending">PENDIENTE</span>
+                </article>
 
-                <div class="dp-tracker-item">
-                  <div class="dp-tracker-header">
+                <article class="dp-tracker-item">
+                  <img src="assets/media/digital/presencia/icono7.png" alt="" class="dp-tracker-icon" aria-hidden="true">
+                  <div class="dp-tracker-content">
                     <h4 class="dp-tracker-category">Resultados &amp; mejoras</h4>
-                    <span class="dp-status-badge dp-status-pending">PENDIENTE</span>
+                    <p class="dp-tracker-note">Rendimiento de tráfico agregado, análisis de diagnósticos completados y registros de interacción continua con datos reales.</p>
                   </div>
-                  <p class="dp-tracker-note">Rendimiento de tráfico agregado, análisis de diagnósticos completados y registros de interacción continua con datos reales.</p>
-                </div>
+                  <span class="dp-status-badge dp-status-pending">PENDIENTE</span>
+                </article>
               </div>
 
               <div class="dp-live-project-footer">
@@ -1152,6 +1160,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2.2"></script>
+  <script src="script.js?v=2.3"></script>
 </body>
 </html>

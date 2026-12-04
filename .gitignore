@@ -1,3 +1,5 @@
 *.scp
 *.docx
 digitalplan.md
+user_feedback/
+email_auto_response.js
