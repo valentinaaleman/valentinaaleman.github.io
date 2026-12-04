@@ -1,0 +1,15 @@
+Asunto: Cierre de la web y montaje final de Presencia Digital
+
+Hola Guille,
+
+Entendí lo que me explicaste de los artes. Para no complicarte reconstruyendo los títulos y collages en HTML/CSS, la idea es trabajar con los componentes gráficos terminados y dejar en código lo que realmente tiene que ser funcional y editable: botones, preguntas, respuestas, progreso, estados y formularios.
+
+Te paso la referencia aprobada, los recortes que pude recuperar y la guía de montaje. Los recortes sirven para avanzar y contrastar el diseño; todavía tenemos que recuperar los originales limpios y las versiones gráficas EN para dejar el paquete definitivo sin comprometer calidad.
+
+Me gustaría que las tres pantallas queden lo más fieles posible a la referencia: cabeceras, stickers, jerarquía, tarjetas, iconos y proporciones. En el cuestionario, mantener una pregunta a la vez, con todas sus opciones de respuesta y scroll vertical natural dentro del modal. Alinear los botones inferiores y habilitar Siguiente únicamente después de seleccionar una respuesta. Conservar las respuestas al retroceder y mostrar los resultados solo al completar las cinco preguntas. En Proyecto en vivo, compactar las siete áreas y dejar scroll interno cuando haga falta. Resultados, formulario y confirmación pueden ser más limpios, sin collages nuevos, pero siguiendo el mismo sistema visual.
+
+Para terminar la web, revisemos también el enlace de Desarrollo y tecnología del footer (ahora lleva a Presencia Digital), la alineación de los textos pequeños de abajo, la versión completa en español e inglés, el dominio y hello@valentinaaleman.com. Queda probar los correos automáticos y que me indiques dónde puedo configurar mi firma profesional.
+
+Me gustaría que hagamos una última revisión de diseño y funcionamiento para cerrar y lanzar. Cualquier cosa que te falte, me avisas.
+
+Un abrazo.
