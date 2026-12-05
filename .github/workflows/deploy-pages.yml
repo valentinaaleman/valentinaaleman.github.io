@@ -1,0 +1,68 @@
+name: Deploy Bilingual GitHub Pages (ES + EN)
+
+on:
+  push:
+    branches:
+      - main
+      - EN
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (ES)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src-es
+
+      - name: Checkout EN (English)
+        uses: actions/checkout@v4
+        with:
+          ref: EN
+          path: src-en
+
+      - name: Assemble bilingual _site artifact
+        run: |
+          rm -rf _site
+          mkdir -p _site _site/en
+
+          # Spanish root (/)
+          cp src-es/index.html src-es/style.css src-es/script.js src-es/CNAME _site/
+          cp -r src-es/assets _site/assets
+
+          # English subpath (/en/)
+          cp src-en/index.html src-en/style.css src-en/script.js _site/en/
+          cp -r src-en/assets _site/en/assets
+
+          # Exclude non-public/staging asset folders if present
+          rm -rf _site/assets/VALEN_10_Assets_Web _site/assets/signature
+          rm -rf _site/en/assets/VALEN_10_Assets_Web _site/en/assets/signature
+
+          # Disable Jekyll processing
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
